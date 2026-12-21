@@ -1,4 +1,4 @@
-import * as Base from '/hzhanfer.github.io/_base/main.js';
+import * as Base from '/_base/main.js';
 
 
 const licenseDisplay = document.getElementById('license-display');

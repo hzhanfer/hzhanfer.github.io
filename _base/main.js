@@ -1,4 +1,4 @@
-const infoResp = await fetch('/hzhanfer.github.io/info.json');
+const infoResp = await fetch('/info.json');
 export const info = await infoResp.json();
 
 
