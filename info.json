@@ -1,0 +1,15 @@
+{
+    "version": "v1.0.0",
+    "contact-email": "hanfer.contact@gmail.com",
+    "license-file-path": "/LICENSE.md",
+
+    "website-status": {
+        "under-maintenance": true,
+        "allow-access": true,
+
+        "status-message": {
+            "title": "Under construction...",
+            "message": "Yer fat sharky's still make stuff! Want see? Click enter below:"
+        }
+    }
+}

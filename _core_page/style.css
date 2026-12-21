@@ -1,0 +1,105 @@
+#top-bar {
+    padding: 10px;
+    width: 100%;
+    border-bottom: 1px solid black;
+    background-color: #1a1120;
+    display: flex;
+    flex-direction: row;
+    flex-shrink: 0;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+
+#nav-panel {
+    width: 360px;
+    height: 100%;
+    min-height: 0;
+    padding: 20px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 20px;
+    background-color: #0f0a13;
+    border-right: 1px solid black;
+}
+
+#nav-panel-option-cont {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px;
+    gap: 10px;
+    background-color: #18111f;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+#nav-panel-option-cont a {
+    padding: 5px;
+    font-size: 12pt;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    border-radius: inherit;
+    transition: all 0.2s ease;
+}
+
+#nav-panel-option-cont a:hover, #nav-panel-option-cont a:focus {
+    text-decoration: none;
+    background-color: #efd3ff15;
+    transform: scale(1.05);
+}
+
+#nav-panel-option-cont a[data-selected] {
+    background-color: #efd3ff28;
+}
+
+#nav-panel-option-cont a[data-selected]:hover, #nav-panel-option-cont a[data-selected]:focus {
+    background-color: #efd3ff49;
+}
+
+#nav-panel-socials-cont {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-panel-socials {
+    display: block;
+    opacity: 0.75;
+    transition: all 0.2s ease;
+}
+
+.nav-panel-socials:hover, .nav-panel-socials:focus {
+    opacity: 1;
+}
+
+
+@media (max-width: 768px) {
+    #nav-panel {
+        z-index: 2;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: -360px;
+        height: auto;
+        background-color: #0f0a1362;
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        transition: left 0.2s ease;
+    }
+}
+
+@media (min-width: 1024px) {
+    #top-bar {
+        display: none;
+    }
+}
