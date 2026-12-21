@@ -3,7 +3,7 @@
     width: 100%;
     border-bottom: 1px solid black;
     background-color: #1a1120;
-    display: flex;
+    display: none;
     flex-direction: row;
     flex-shrink: 0;
     justify-content: space-between;
@@ -82,8 +82,24 @@
     opacity: 1;
 }
 
+#nav-panel-close-btn {
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 20px;
+}
+
 
 @media (max-width: 768px) {
+    #top-bar {
+        display: flex;
+    }
+
+    #nav-panel-close-btn {
+        display: block;
+    }
+
     #nav-panel {
         z-index: 2;
         position: absolute;
@@ -95,11 +111,5 @@
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
         transition: left 0.2s ease;
-    }
-}
-
-@media (min-width: 1024px) {
-    #top-bar {
-        display: none;
     }
 }

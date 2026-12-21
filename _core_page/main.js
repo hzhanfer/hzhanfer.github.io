@@ -12,10 +12,11 @@ copyContactEmail.addEventListener('click', async (e) => {
 
 const navPanel = document.getElementById('nav-panel');
 const navPanelOpenBtn = document.getElementById('nav-panel-open-btn');
+const navPanelCloseBtn = document.getElementById('nav-panel-close-btn');
 
 let navPanelOpen = false;
 
-navPanelOpenBtn.addEventListener('click', () => {
+function navPanelToggle() {
     navPanelOpen = !navPanelOpen;
 
     navPanel.inert = !navPanelOpen;
@@ -25,7 +26,10 @@ navPanelOpenBtn.addEventListener('click', () => {
     } else {
         navPanel.style.left = '-360px';
     }
-});
+}
+
+navPanelOpenBtn.addEventListener('click', navPanelToggle);
+navPanelCloseBtn.addEventListener('click',navPanelToggle);
 
 
 const mobileMedia = window.matchMedia('(max-width: 768px)');
