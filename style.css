@@ -27,8 +27,8 @@ body {
     width: 164px;
     height: 164px;
     background-color: var(--text-color);
-    mask: url('/_icons/favicon.png') center / contain no-repeat;
-    -webkit-mask: url('/_icons/favicon.png') center / contain no-repeat;
+    mask: url('/hzhanfer.github.io/_icons/favicon.png') center / contain no-repeat;
+    -webkit-mask: url('/hzhanfer.github.io/_icons/favicon.png') center / contain no-repeat;
     animation: initial-animation-favicon 1.5s ease;
 }
 
