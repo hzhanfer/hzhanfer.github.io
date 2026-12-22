@@ -24,7 +24,7 @@ function navPanelToggle() {
     if (navPanelOpen) {
         navPanel.style.left = '0';
     } else {
-        navPanel.style.left = '-360px';
+        navPanel.style.left = '-100%';
     }
 }
 

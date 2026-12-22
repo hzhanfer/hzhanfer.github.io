@@ -111,6 +111,7 @@ li {
     text-align: center;
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
 #web-status-msg-inner p {
