@@ -57,6 +57,14 @@ for (const t of toastTargets) {
     });
 }
 
+document.addEventListener('pointerdown', event => {
+    if (!activeTarget || event.pointerType !== 'touch') return;
+
+    if (!activeTarget.contains(event.target)) {
+        toastHide();
+    }
+});
+
 document.addEventListener('pointermove', event => {
     if (activeMode === 'pointer' && event.pointerType === 'mouse') {
         toastPosition(event.clientX, event.clientY);
