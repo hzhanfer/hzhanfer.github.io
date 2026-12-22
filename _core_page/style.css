@@ -61,10 +61,6 @@
     background-color: #efd3ff28;
 }
 
-#nav-panel-option-cont a[data-selected]:hover, #nav-panel-option-cont a[data-selected]:focus {
-    background-color: #efd3ff49;
-}
-
 #nav-panel-socials-cont {
     display: flex;
     flex-direction: row;
