@@ -6,7 +6,7 @@ This license governs the use, reproduction, distribution, and permitted activiti
 
 ---
 
-## Source Code Restrictions
+## 1. Source Code Restrictions
 
 The source code contained in this repository is protected by copyright.
 
@@ -18,7 +18,7 @@ You are NOT permitted to:
 - Use the source code in other projects without explicit written permission from the copyright owner.
 - Claim ownership or authorship of the source code.
 
-## Non-Source-Code Files
+## 2. Non-Source-Code Files
 
 Non-source-code materials are subject to their respective copyright ownership and usage permissions.
 
@@ -34,7 +34,7 @@ Unless explicitly permitted by the copyright owner, inclusion of these materials
 
 Any separately stated permission for an individual asset takes precedence over this general restriction.
 
-## Characters
+## 3. Characters
 
 Character profiles are publicly available for reading, personal reference, and text-only copying or downloading.
 
@@ -51,7 +51,7 @@ General concepts, common character traits, archetypes, and independently develop
 
 All rights to the original characters and their sufficiently distinctive creative expressions remain with their respective copyright owner.
 
-## Associated Platforms and Online Presence
+## 4. Associated Platforms and Online Presence
 
 The copyright owner's official online presence may include websites and accounts on platforms such as:
 
@@ -67,19 +67,19 @@ This license does not grant permission to impersonate the copyright owner, false
 
 Each external platform remains subject to its own Terms of Service, community guidelines, and content policies.
 
-## Unauthorized Use
+## 5. Unauthorized Use
 
 Unauthorized copying, redistribution, modification, exploitation, or use of protected materials is prohibited.
 
 Violations of these terms may result in revocation of granted permissions, requests for removal of infringing materials, or other appropriate action permitted by applicable law.
 
-## Copyright Ownership
+## 6. Copyright Ownership
 
 All rights to original source code, creative works, branding, and other materials remain with their respective copyright owners unless otherwise explicitly stated.
 
 Nothing in this license transfers ownership of copyrighted materials to another person.
 
-## Contact and Permission
+## 7. Contact and Permission
 
 For requests involving source code usage, copying, modification, redistribution, character reproduction, licensing, or other permissions, obtain explicit written authorization from the copyright owner.
 
@@ -91,7 +91,7 @@ Permission granted for one purpose does not automatically grant permission for o
 
 Only correspondence from officially designated contact channels should be treated as confirmation of authorization.
 
-## Acceptance and Scope
+## 8. Acceptance and Scope
 
 By accessing or using materials under this license, you acknowledge the applicable copyright and usage restrictions.
 
