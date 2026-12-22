@@ -149,22 +149,7 @@ li {
     opacity: 0;
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    animation: toast-throbbing 2.5s ease-in-out infinite;
-    transition: opacity 0.2s ease;
-}
-
-@keyframes toast-throbbing {
-    0% {
-        transform: scale(1);
-    }
-
-    50% {
-        transform: scale(1.05);
-    }
-
-    100% {
-        transform: scale(1);
-    }
+    transition: all 0.2s ease;
 }
 
 
