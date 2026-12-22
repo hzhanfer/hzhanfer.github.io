@@ -112,6 +112,7 @@ li {
     justify-content: center;
     align-items: center;
     padding: 20px;
+    max-width: 100%;
 }
 
 #web-status-msg-inner p {
@@ -121,8 +122,8 @@ li {
 #web-status-msg-inner button {
     color: var(--text-color);
     font-weight: bold;
-    font-size: 10pt;
-    padding: 10px 20px;
+    font-size: 9pt;
+    padding: 10px;
 }
 
 #web-status-msg-enter-btn {
