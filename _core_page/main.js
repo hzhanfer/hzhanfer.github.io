@@ -10,6 +10,8 @@ copyContactEmail.addEventListener('click', async (e) => {
 });
 
 
+const topBar = document.getElementById('top-bar');
+
 const navPanel = document.getElementById('nav-panel');
 const navPanelOpenBtn = document.getElementById('nav-panel-open-btn');
 const navPanelCloseBtn = document.getElementById('nav-panel-close-btn');
@@ -20,6 +22,7 @@ function navPanelToggle() {
     navPanelOpen = !navPanelOpen;
 
     navPanel.inert = !navPanelOpen;
+    topBar.inert = navPanelOpen;
 
     if (navPanelOpen) {
         navPanel.style.left = '0';
