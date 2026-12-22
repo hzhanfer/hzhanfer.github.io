@@ -6,5 +6,4 @@ const licenseDisplay = document.getElementById('license-display');
 const licenseTextResp = await fetch(Base.info['license-file-path']);
 const licenseText = await licenseTextResp.text();
 
-const licenseMarkdown = Base.createMarkdown(licenseText);
-licenseDisplay.appendChild(licenseMarkdown);
+Base.parseMarkdown(licenseDisplay, licenseText);

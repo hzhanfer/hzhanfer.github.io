@@ -22,14 +22,23 @@ const OFFSET = 15;
 
 for (const t of toastTargets) {
     if (t.hasAttribute('data-toast-clicked')) {
-        t.addEventListener('click', () => {
-            toastShow(t, 'clicked');
+        t.addEventListener('click', event => {
+            const isMobile = event.pointerType === 'touch';
+
+            toastShow(t, 'clicked', isMobile ? null : event);
+
+            if (isMobile) {
+                toastPositionElement(t);
+            }
         });
     }
 
     t.addEventListener('pointerenter', event => {
         if (event.pointerType === 'mouse') {
             toastShow(t, 'pointer', event);
+        } else if (event.pointerType === 'touch') {
+            toastShow(t, 'pointer');
+            toastPositionElement(t);
         }
     });
 
@@ -64,9 +73,9 @@ function toastShow(t, mode, event = null) {
 
     toast.style.opacity = '1';
 
-    if (mode === 'focus') {
+    if (mode === 'focus' || !event) {
         toastPositionElement(t);
-    } else if (event) {
+    } else {
         toastPosition(event.clientX, event.clientY);
     }
 }
@@ -146,9 +155,7 @@ if (info["website-status"]["under-maintenance"] &&
 }
 
 
-export function createMarkdown(str) {
-    const root = document.createElement('div');
-
+export function parseMarkdown(root, str) {
     let list = null;
 
     // parse inline Markdown
@@ -267,5 +274,4 @@ export function createMarkdown(str) {
     }
 
     flushList();
-    return root;
 }
