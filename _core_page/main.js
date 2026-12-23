@@ -11,6 +11,7 @@ copyContactEmail.addEventListener('click', async (e) => {
 
 
 const topBar = document.getElementById('top-bar');
+const mainContent = document.getElementById('main-content');
 
 const navPanel = document.getElementById('nav-panel');
 const navPanelOpenBtn = document.getElementById('nav-panel-open-btn');
@@ -23,6 +24,7 @@ function navPanelToggle() {
 
     navPanel.inert = !navPanelOpen;
     topBar.inert = navPanelOpen;
+    mainContent.inert = navPanelOpen;
 
     if (navPanelOpen) {
         navPanel.style.left = '0';
