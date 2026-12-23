@@ -54,11 +54,15 @@
 #nav-panel-option-cont a:hover, #nav-panel-option-cont a:focus {
     text-decoration: none;
     background-color: #efd3ff15;
-    transform: scale(1.1);
+    transform: scale(1.075);
 }
 
 #nav-panel-option-cont a[data-selected] {
     background-color: #efd3ff28;
+}
+
+#nav-panel-option-cont a[data-selected]:hover, #nav-panel-option-cont a[data-selected]:focus {
+    background-color: #efd3ff52;
 }
 
 #nav-panel-socials-cont {
