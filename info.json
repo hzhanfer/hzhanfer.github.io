@@ -1,7 +1,10 @@
 {
     "version": "v1.0.0",
+
     "contact-email": "hanfer.contact@gmail.com",
+
     "license-file-path": "/LICENSE.md",
+    "license-for-chars-url": "https://raw.githubusercontent.com/hzhanfer/MyCharacters/main/LICENSE.md",
 
     "website-status": {
         "under-maintenance": true,

@@ -162,124 +162,133 @@ if (info["website-status"]["under-maintenance"] &&
     });
 }
 
+function parseInline(root, text, parent) {
+    const pattern = /(\*\*\*|___)(.+?)\1|(\*\*|__)(.+?)\3|(\*|_)(.+?)\5|~~(.+?)~~|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)/g;
+
+    let last = 0;
+    let match;
+
+    while ((match = pattern.exec(text)) !== null) {
+        if (match.index > last) {
+            parent.appendChild(
+                document.createTextNode(text.slice(last, match.index))
+            );
+        }
+
+        let element;
+
+        if (match[1]) {
+            element = document.createElement('strong');
+            const em = document.createElement('em');
+            em.textContent = match[2];
+            element.appendChild(em);
+
+        } else if (match[3]) {
+            element = document.createElement('strong');
+            element.textContent = match[4];
+
+        } else if (match[5]) {
+            element = document.createElement('em');
+            element.textContent = match[6];
+
+        } else if (match[7]) {
+            element = document.createElement('del');
+            element.textContent = match[7];
+
+        } else if (match[8]) {
+            element = document.createElement('code');
+            element.textContent = match[8];
+
+        } else if (match[9]) {
+            element = document.createElement('a');
+            element.textContent = match[9];
+            element.href = match[10];
+            if (match[10][0] != '/' && match[10][0] != '.') {
+                element.target = '_blank';
+                element.rel = 'noopener noreferrer';
+            }
+        }
+
+        parent.appendChild(element);
+        last = pattern.lastIndex;
+    }
+
+    if (last < text.length) {
+        parent.appendChild(
+            document.createTextNode(text.slice(last))
+        );
+    }
+}
+
+function flushList(root, list) {
+    if (!list) return null;
+
+    root.appendChild(list);
+    return null;
+}
+
+function processLine(root, line, list) {
+    // empty line
+    if (!line.trim()) {
+        list = flushList(root, list);
+        root.appendChild(document.createElement('br'));
+        return list;
+    }
+
+    // horizontal line
+    if (/^\s*---+\s*$/.test(line)) {
+        list = flushList(root, list);
+
+        const hr = document.createElement('div');
+        hr.className = 'horiz-line';
+        root.appendChild(hr);
+        return list;
+    }
+
+    // heading
+    const heading = line.match(/^(#{1,6})[ \t]+(.*)$/);
+
+    if (heading) {
+        list = flushList(root, list);
+
+        const h = document.createElement(`h${heading[1].length}`);
+        parseInline(root, heading[2].trim(), h);
+        root.appendChild(h);
+        return list;
+    }
+
+    // unordered list
+    const item = line.match(/^[ \t]*[*+-][ \t]+(.*)$/);
+
+    if (item) {
+        if (!list) {
+            list = document.createElement('ul');
+        }
+
+        const li = document.createElement('li');
+        parseInline(root, item[1].trim(), li);
+        list.appendChild(li);
+
+        return list;
+    }
+
+    // ordinary paragraph
+    list = flushList(root, list);
+
+    const p = document.createElement('p');
+    parseInline(root, line, p);
+    root.appendChild(p);
+
+    return list;
+}
 
 export function parseMarkdown(root, str) {
     let list = null;
+    root.classList.add('markdown');
 
-    // parse inline Markdown
-    function parseInline(text, parent) {
-        const pattern = /(\*\*\*|___)(.+?)\1|(\*\*|__)(.+?)\3|(\*|_)(.+?)\5|~~(.+?)~~|`([^`]+)`/g;
-
-        let last = 0;
-        let match;
-
-        while ((match = pattern.exec(text)) !== null) {
-            // text before formatting
-            if (match.index > last) {
-                parent.appendChild(
-                    document.createTextNode(text.slice(last, match.index))
-                );
-            }
-
-            let element;
-
-            if (match[1]) {
-                element = document.createElement('strong');
-                const em = document.createElement('em');
-                em.textContent = match[2];
-                element.appendChild(em);
-            } else if (match[3]) {
-                element = document.createElement('strong');
-                element.textContent = match[4];
-            } else if (match[5]) {
-                element = document.createElement('em');
-                element.textContent = match[6];
-            } else if (match[7]) {
-                element = document.createElement('del');
-                element.textContent = match[7];
-            } else {
-                element = document.createElement('code');
-                element.textContent = match[8];
-            }
-
-            parent.appendChild(element);
-            last = pattern.lastIndex;
-        }
-
-        // remaining text
-        if (last < text.length) {
-            parent.appendChild(
-                document.createTextNode(text.slice(last))
-            );
-        }
-    }
-
-    function flushList() {
-        if (!list) return;
-
-        root.appendChild(list);
-        list = null;
-    }
-
-    function processLine(line) {
-        // empty line
-        if (!line.trim()) {
-            flushList();
-            root.appendChild(document.createElement('br'));
-            return;
-        }
-
-        // horizontal line
-        if (/^\s*---+\s*$/.test(line)) {
-            flushList();
-
-            const hr = document.createElement('div');
-            hr.className = 'horiz-line';
-            root.appendChild(hr);
-            return;
-        }
-
-        // heading
-        const heading = line.match(/^(#{1,6})[ \t]+(.*)$/);
-
-        if (heading) {
-            flushList();
-
-            const h = document.createElement(
-                `h${heading[1].length}`
-            );
-
-            parseInline(heading[2].trim(), h);
-            root.appendChild(h);
-            return;
-        }
-
-        // Unordered list
-        const item = line.match(/^[ \t]*[*+-][ \t]+(.*)$/);
-
-        if (item) {
-            if (!list) {
-                list = document.createElement('ul');
-            }
-
-            const li = document.createElement('li');
-            parseInline(item[1].trim(), li);
-            list.appendChild(li);
-            return;
-        }
-
-        // ordinary paragraph
-        flushList();
-
-        const p = document.createElement('p');
-        parseInline(line, p);
-        root.appendChild(p);
-    }
-
-    // process lines
     for (const line of str.split(/\r\n|\n|\r/)) {
-        processLine(line);
+        list = processLine(root, line, list);
     }
 
-    flushList();
+    flushList(root, list);
 }

@@ -4,8 +4,6 @@ Copyright © 2026 hz. Hanfer. All Rights Reserved.
 
 This license governs the use, reproduction, distribution, and permitted activities involving the website, repository, original materials, and associated content owned by Hanfer.
 
----
-
 ## 1. Source Code Restrictions
 
 The source code contained in this repository is protected by copyright.
@@ -36,20 +34,7 @@ Any separately stated permission for an individual asset takes precedence over t
 
 ## 3. Characters
 
-Character profiles are publicly available for reading, personal reference, and text-only copying or downloading.
-
-Permission to access, copy, or download character documentation does not grant permission to claim ownership of, reproduce, redistribute, or create substantially identical copies of the characters themselves.
-
-The following activities require explicit written permission from the copyright owner:
-
-- Reproducing a character's distinctive visual design or identifying features.
-- Recreating a character with substantially identical distinctive characteristics.
-- Reproducing or adapting substantial portions of a character's original lore, biography, or other protected creative expression.
-- Presenting another person's reproduction of the character as an independently created original character.
-
-General concepts, common character traits, archetypes, and independently developed ideas are not claimed as exclusive property.
-
-All rights to the original characters and their sufficiently distinctive creative expressions remain with their respective copyright owner.
+See [hzhanfer.github.io/read_license/?char](./?char), for GitHub viewing see [https://github.com/hzhanfer/MyCharacters?tab=License-1-ov-file](https://github.com/hzhanfer/MyCharacters?tab=License-1-ov-file) instead.
 
 ## 4. Associated Platforms and Online Presence
 
@@ -98,9 +83,3 @@ By accessing or using materials under this license, you acknowledge the applicab
 This license applies only to materials and activities over which the copyright owner has the necessary rights or authority.
 
 Nothing in this document overrides applicable laws, third-party intellectual property rights, or the independent Terms of Service of external platforms.
-
----
-
-All Rights Reserved.
-
-Copyright © 2026 Hanfer.
