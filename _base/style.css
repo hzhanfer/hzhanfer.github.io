@@ -245,6 +245,10 @@ li {
     min-height: 0;
 }
 
+.max-width-parent {
+    max-width: 100%;
+}
+
 .max-height-parent {
     max-height: 100%;
 }
@@ -266,6 +270,10 @@ li {
     text-align: center;
 }
 
+
+.url {
+    color: #ff91af;
+}
 
 .url-or-trigger-text {
     transition: transform 0.2s ease;
