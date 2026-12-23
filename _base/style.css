@@ -152,15 +152,12 @@ li {
     transition: all 0.2s ease;
 }
 
-.markdown {
-    text-align: justify;
-}
 
 .markdown a {
     color: #ff91af;
 }
 
-.markdown li::marker {
+.markdown li {
     list-style-type: circle;
 }
 
