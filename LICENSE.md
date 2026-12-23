@@ -1,5 +1,7 @@
 # Copyright and Usage License
 
+[https://github.com/hzhanfer/hzhanfer.github.io?tab=License-1-ov-file](https://github.com/hzhanfer/hzhanfer.github.io?tab=License-1-ov-file)
+
 Copyright © 2026 hz. Hanfer. All Rights Reserved.
 
 This license governs the use, reproduction, distribution, and permitted activities involving the website, repository, original materials, and associated content owned by Hanfer.
