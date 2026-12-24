@@ -149,16 +149,33 @@ li {
     opacity: 0;
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    transition: all 0.2s ease;
+    transition: opacity 0.2s ease;
 }
 
+.markdown {
+    text-align: justify;
+}
 
 .markdown a {
     color: #ff91af;
 }
 
 .markdown li {
-    list-style-type: circle;
+    list-style: none;
+}
+
+.markdown li::before {
+    content: '\2013\00A0\00A0';
+}
+
+@media (max-width: 768px) {
+    #toast {
+        transition: all 0.2s ease;
+    }
+
+    .markdown {
+        text-align: left;
+    }
 }
 
 

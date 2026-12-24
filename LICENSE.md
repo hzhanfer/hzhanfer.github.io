@@ -1,6 +1,8 @@
-# Copyright and Usage License
-
 [https://github.com/hzhanfer/hzhanfer.github.io?tab=License-1-ov-file](https://github.com/hzhanfer/hzhanfer.github.io?tab=License-1-ov-file)
+
+---
+
+# Copyright and Usage License
 
 Copyright © 2026 hz. Hanfer. All Rights Reserved.
 
@@ -72,7 +74,7 @@ For requests involving source code usage, copying, modification, redistribution,
 
 Official correspondence and permission requests may be directed to:
 
-**Email:** hanfer.contact@gmail.com
+**Email:** `hanfer.contact@gmail.com`
 
 Permission granted for one purpose does not automatically grant permission for other purposes.
 

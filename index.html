@@ -14,22 +14,19 @@
     <title>Hanfer's Works</title>
     <link rel="icon" type="image/png" sizes="512x512" href="/_icons/favicon.png">
     <link rel="stylesheet" href="/_base/style.css">
-    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <img id="background-image" draggable="false" alt="Background Image" src="/_images/splash_art.png">
-    <div id="background-image-vignette"></div>
     <div class="absolute center flex-column flex-cross-center" style="gap:10px">
-        <span id="favicon"></span>
-        <p style="font-size:15pt">Click anywhere to continue.</p>
+        <span class="icon" style="--url:url('/_icons/favicon.png');width:128px;height:128px"></span>
+        <p style="font-size:15pt">Wait! Ye sharky is transport ye...</p>
     </div>
-    <div class="absolute start-bottom start-left full-parent-w flex-row flex-space-between alpha-25" style="font-size:15pt;padding:20px">
+    <div class="absolute start-bottom start-left full-parent-w flex-row flex-space-between alpha-25" style="font-size:10pt;padding:20px;gap:10px">
         <p class="version">v0.0.0</p>
         <p>Copyright &copy; 2026 hz. Hanfer. All Rights Reserved.</p>
     </div>
-    <div class="absolute start-top start-left full-parent-w full-parent-h">
-        <a data-toast="Click already! Am waiting to be petted..." class="block full-parent-w full-parent-h" href="/home/"></a>
-    </div>
     <script defer type="module" src="/_base/main.js"></script>
+    <script defer>
+        window.location.href = '/home/';
+    </script>
 </body>
 </html>

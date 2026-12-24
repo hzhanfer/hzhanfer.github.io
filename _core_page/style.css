@@ -33,7 +33,7 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     padding: 10px;
-    gap: 7.5px;
+    gap: 10px;
     background-color: #18111f;
     border: 1px solid black;
     border-radius: 10px;
@@ -47,22 +47,24 @@
     flex-direction: column;
     gap: 10px;
     align-items: center;
-    border-radius: inherit;
+    border-radius: 5px;
     transition: all 0.2s ease;
 }
 
 #nav-panel-option-cont a:hover, #nav-panel-option-cont a:focus {
     text-decoration: none;
     background-color: #efd3ff15;
-    transform: scale(1.075);
+    transform: scale(1.05);
 }
 
 #nav-panel-option-cont a[data-selected] {
     background-color: #efd3ff28;
+    transform: scale(1.05);
 }
 
 #nav-panel-option-cont a[data-selected]:hover, #nav-panel-option-cont a[data-selected]:focus {
     background-color: #efd3ff52;
+    transform: scale(1.1);
 }
 
 #nav-panel-socials-cont {
